@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.bg-header-img {
+  background-image: url("./assets/images/banner-n.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* @font-face {
+  font-family: "Cairo";
+  src: url("../src/assets/fonts/Cairo/Cairo-VariableFont_slnt\,wght.ttf");
+}
+body{
+  font-family: "Cairo";
+} */
+

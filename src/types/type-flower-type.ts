@@ -1,0 +1,1 @@
+export type FlowerType = "pot" | "box" | "daste" | "jam";
